@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FIB Gangs Group</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    background:#05070d;
+    color:#e8edf5;
+    font-family:"Courier New",monospace;
+    display:flex;align-items:center;justify-content:center;
+    overflow:hidden;
+    padding:18px;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;
+    background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 3px);
+  }
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;
+    background:radial-gradient(circle at center,transparent 40%,rgba(0,0,0,.75) 100%);
+  }
+  .card{
+    width:100%;max-width:520px;text-align:center;
+    border:2px solid #c8102e;
+    background:linear-gradient(180deg,#0a1224,#070a14);
+    box-shadow:0 0 30px rgba(200,16,46,.45),inset 0 0 40px rgba(0,40,120,.25);
+    padding:26px 20px 28px;
+    animation:flick 4s infinite;
+  }
+  .bar{
+    background:#c8102e;color:#fff;font-weight:bold;letter-spacing:3px;
+    padding:8px;margin:-26px -20px 22px;font-size:13px;
+    animation:blink 1s steps(2) infinite;
+  }
+  svg{width:120px;height:140px;filter:drop-shadow(0 0 12px rgba(60,120,255,.6))}
+  h1{
+    margin-top:14px;font-size:30px;letter-spacing:6px;color:#fff;
+    text-shadow:2px 0 #c8102e,-2px 0 #2a6bff;
+  }
+  h2{
+    margin-top:6px;font-size:15px;letter-spacing:4px;color:#9fb4d9;font-weight:normal;
+  }
+  .line{height:1px;background:linear-gradient(90deg,transparent,#c8102e,transparent);margin:20px 0}
+  .alert{
+    color:#ff3b4f;font-weight:bold;font-size:18px;letter-spacing:2px;margin-bottom:14px;
+  }
+  p{font-size:15px;line-height:1.6;color:#dbe4f5;margin-bottom:12px}
+  p b{color:#ff3b4f}
+  .loc{
+    display:inline-block;margin-top:6px;padding:10px 14px;
+    border:1px dashed #ff3b4f;color:#fff;font-size:14px;
+    background:rgba(200,16,46,.12);
+  }
+  .status{
+    margin-top:20px;font-size:12px;color:#7f93b8;letter-spacing:2px;
+  }
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff3b4f;margin-right:6px;animation:blink 1s steps(2) infinite}
+  @keyframes blink{50%{opacity:.25}}
+  @keyframes flick{0%,92%,100%{opacity:1}93%{opacity:.85}95%{opacity:1}97%{opacity:.8}}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="bar">⚠ ANDA TELAH MEMASUKI PEKARANGAN FBI GROUP COMPANY TANPA IZIN! ⚠</div>
+
+    <svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg">
+      <path d="M60 4 L112 22 V70 C112 104 88 126 60 136 C32 126 8 104 8 70 V22 Z" fill="#0b1b45" stroke="#d9e2ff" stroke-width="4"/>
+      <path d="M60 14 L102 28 V70 C102 98 82 116 60 125 C38 116 18 98 18 70 V28 Z" fill="none" stroke="#c8102e" stroke-width="2"/>
+      <circle cx="60" cy="48" r="16" fill="none" stroke="#d9e2ff" stroke-width="2"/>
+      <path d="M60 36 L63 45 H73 L65 51 L68 60 L60 55 L52 60 L55 51 L47 45 H57 Z" fill="#c8102e"/>
+      <text x="60" y="95" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="26" fill="#ffffff" letter-spacing="2">FIB</text>
+      <text x="60" y="111" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#9fb4d9" letter-spacing="2">GANGS GROUP</text>
+    </svg>
+
+    <h1>FIB</h1>
+    <h2>GANGS GROUP</h2>
+
+    <div class="line"></div>
+
+    <div class="alert">YOU ARE UNDER INVESTIGATION</div>
+
+    <p>KAMU TERDETEKSI<b>MEMASUKI</b> PEKARANGAN FBI TANPA IZIN <b>TERKENA PASAL 7.7:18</b>.</p>
+    <p>FBI AKAN MELACAK MU MEMAKAI IP ADDRESS<b>192.1.1.132</b>.</p>
+    <p>You are being monitored by the FIB and your account appears <b>suspicious</b>.</p>
+
+    <div class="loc">📍 (FBI GETTING YOUR DEVICE ID)</div>
+
+    <div class="status"><span class="dot"></span>This website are not longer safe· IP LOGGED</div>
+  </div>
+</body>
+</html>
